@@ -1,16 +1,17 @@
 # atelier-ds
 
-Shared design system for Atelier sites: the blog + portfolio and the Atelier6K demo.
-Tokens, base CSS, components, motion helpers, console-style input (keyboard + gamepad) and the underwater background.
+The design system behind [minhthuan.dev](https://minhthuan.dev/) and the [Atelier6K](https://minhthuan.dev/atelier-keypad/) demo: tokens, components, motion, and menus you can drive with a keyboard or gamepad.
 
-**Read [DESIGN.md](DESIGN.md) first.** It is the formula every page follows.
+![Style guide showing the Atelier theme and its colours](docs/images/styleguide.jpg)
+
+**Read [DESIGN.md](DESIGN.md) first.** It is the formula every page follows. Every theme is tested for colour contrast.
 
 ## Use it
 
 Static site (no build step), e.g. Atelier6K:
 
 ```bash
-npm run vendor -- ~/Projects/Keyboards/atelier-keypad-ds/site   # copies dist/ to site/vendor/atelier-ds/
+npm run vendor -- /path/to/your/site   # copies dist/ to vendor/atelier-ds/ there
 ```
 
 ```html
@@ -23,7 +24,7 @@ npm run vendor -- ~/Projects/Keyboards/atelier-keypad-ds/site   # copies dist/ t
 </script>
 ```
 
-Site with a build (Astro blog), once this repo is pushed and tagged:
+Site with a build step (Astro, Vite and so on):
 
 ```bash
 pnpm add github:AtelierMizumi/atelier-ds#v0.1.0
